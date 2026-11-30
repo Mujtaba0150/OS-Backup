@@ -1,0 +1,27 @@
+(defcfg
+	process-unmapped-keys yes
+	;; Don't grab espanso's virtual keyboard, otherwise espanso reads back
+	;; its own injected keystrokes through kanata and loops.
+	linux-dev-names-exclude (
+		"Espanso virtual device"
+	)
+)
+
+(defsrc
+	;; MetaLeft
+	ralt
+	CapsLock
+)
+
+(defalias
+	CapsLock-mod bks
+    win-mod MetaLeft
+	;; win-mod (tap-hold-release 200 200 C-A-Space MetaLeft)
+	;; CapsLock-mod (tap-hold-release 200 200 bks lalt)
+
+)
+
+(deflayer base
+	@win-mod
+    @CapsLock-mod
+)

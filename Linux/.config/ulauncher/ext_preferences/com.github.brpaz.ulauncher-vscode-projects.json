@@ -1,0 +1,11 @@
+{
+  "preferences": {
+    "kw": "vsp",
+    "config_path": "~/.config/Code - Insiders/",
+    "projects_file_path": "~/.config/Code/User/globalStorage/alefragnani.project-manager/",
+    "code_executable_path": "/usr/bin/code-insiders",
+    "include_recent_workspaces": "true",
+    "include_project_manager": "true"
+  },
+  "triggers": {}
+}

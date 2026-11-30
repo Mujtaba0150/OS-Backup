@@ -1,0 +1,445 @@
+# espanso match file
+
+# For a complete introduction, visit the official docs at: https://espanso.org/docs/
+
+# You can use this file to define the base matches (aka snippets)
+# that will be available in every application when using espanso.
+
+# Matches are substitution rules: when you type the "trigger" string
+# it gets replaced by the "replace" string.
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/espanso/espanso/dev/schemas/match.schema.json
+
+matches:
+  # Simple text replacement
+  - trigger: ":espanso"
+    replace: "Hi there!"
+
+  # Current date
+  - trigger: ":date"
+    replace: "{{mydate}}"
+    vars:
+      - name: mydate
+        type: date
+        params:
+          format: "%m/%d/%Y"
+
+  # Shell output
+  - trigger: ":shell"
+    replace: "{{output}}"
+    vars:
+      - name: output
+        type: shell
+        params:
+          cmd: "echo 'Hello from your shell'"
+
+  - trigger: "btw"
+    replace: "by the way"
+    word: true
+    propagate_case: true
+
+  - trigger: "abt"
+    replace: "about"
+    word: true
+    propagate_case: true
+
+  - trigger: "oclock"
+    replace: "o'clock"
+    word: true
+    propagate_case: true
+
+  - trigger: "tbh"
+    replace: "to be honest"
+    word: true
+    propagate_case: true
+
+  - trigger: ":email"
+    replace: "mujtaba0150@gmail.com"
+
+  - trigger: ":email"
+    replace: "mujtaba15@outlook.com"
+
+  - trigger: ":enr"
+    replace: "01-134232-181"
+
+  - trigger: "whos"
+    replace: "who's"
+    word: true
+    propagate_case: true
+
+  - trigger: "dont"
+    replace: "don't"
+    word: true
+    propagate_case: true
+
+  - trigger: "whyd"
+    replace: "why'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "whys"
+    replace: "why's"
+    word: true
+    propagate_case: true
+
+  - trigger: "whats"
+    replace: "what's"
+    word: true
+    propagate_case: true
+
+  - trigger: "whatd"
+    replace: "what'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "wouldnt"
+    replace: "wouldn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "shouldnt"
+    replace: "shouldn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "youd"
+    replace: "you'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "youll"
+    replace: "you'll"
+    word: true
+    propagate_case: true
+
+  - trigger: "youre"
+    replace: "you're"
+    word: true
+    propagate_case: true
+
+  - trigger: "youve"
+    replace: "you've"
+    word: true
+    propagate_case: true
+
+  - triggers: ["i"]
+    replace: "I"
+    word: true
+
+  - triggers: ["im", "Im"]
+    replace: "I'm"
+    word: true
+
+  - triggers: ["ive", "Ive"]
+    replace: "I've"
+    word: true
+
+  - triggers: ["ill", "Ill"]
+    replace: "I'll"
+    word: true
+
+  - triggers: ["id", "Id"]
+    replace: "I'd"
+    word: true
+
+  - trigger: "itd"
+    replace: "it'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "itll"
+    replace: "it'll"
+    word: true
+    propagate_case: true
+
+  - trigger: "shell"
+    replace: "she'll"
+    word: true
+    propagate_case: true
+
+  - trigger: "shed"
+    replace: "she'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "shes"
+    replace: "she's"
+    word: true
+    propagate_case: true
+
+  - trigger: "hes"
+    replace: "he's"
+    word: true
+    propagate_case: true
+
+  - trigger: "hell"
+    replace: "he'll"
+    word: true
+    propagate_case: true
+
+  - trigger: "aint"
+    replace: "ain't"
+    word: true
+    propagate_case: true
+
+  - trigger: "arent"
+    replace: "aren't"
+    word: true
+    propagate_case: true
+
+  - trigger: "cant"
+    replace: "can't"
+    word: true
+    propagate_case: true
+
+  - trigger: "couldnt"
+    replace: "couldn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "didnt"
+    replace: "didn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "doesnt"
+    replace: "doesn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "hadnt"
+    replace: "hadn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "hasnt"
+    replace: "hasn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "havent"
+    replace: "haven't"
+    word: true
+    propagate_case: true
+
+  - trigger: "isnt"
+    replace: "isn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "mustnt"
+    replace: "mustn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "wasnt"
+    replace: "wasn't"
+    word: true
+    propagate_case: true
+
+  - trigger: "werent"
+    replace: "weren't"
+    word: true
+    propagate_case: true
+
+  - trigger: "wont"
+    replace: "won't"
+    word: true
+    propagate_case: true
+
+  - trigger: "wouldve"
+    replace: "would've"
+    word: true
+    propagate_case: true
+
+  - trigger: "shouldve"
+    replace: "should've"
+    word: true
+    propagate_case: true
+
+  - trigger: "couldve"
+    replace: "could've"
+    word: true
+    propagate_case: true
+
+  - trigger: "mightve"
+    replace: "might've"
+    word: true
+    propagate_case: true
+
+  - trigger: "mustve"
+    replace: "must've"
+    word: true
+    propagate_case: true
+
+  - trigger: "theres"
+    replace: "there's"
+    word: true
+    propagate_case: true
+
+  - trigger: "therell"
+    replace: "there'll"
+    word: true
+    propagate_case: true
+
+  - trigger: "thered"
+    replace: "there'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "thats"
+    replace: "that's"
+    word: true
+    propagate_case: true
+
+  - trigger: "thatll"
+    replace: "that'll"
+    word: true
+    propagate_case: true
+
+  - trigger: "thatd"
+    replace: "that'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "heres"
+    replace: "here's"
+    word: true
+    propagate_case: true
+
+  - trigger: "lets"
+    replace: "let's"
+    word: true
+    propagate_case: true
+
+  - trigger: "maam"
+    replace: "ma'am"
+    word: true
+    propagate_case: true
+
+  - trigger: "weve"
+    replace: "we've"
+    word: true
+    propagate_case: true
+
+  - trigger: "wed"
+    replace: "we'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "theyll"
+    replace: "they'll"
+    word: true
+    propagate_case: true
+
+  - trigger: "theyre"
+    replace: "they're"
+    word: true
+    propagate_case: true
+
+  - trigger: "theyd"
+    replace: "they'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "theyve"
+    replace: "they've"
+    word: true
+    propagate_case: true
+
+  - trigger: "thatve"
+    replace: "that've"
+    word: true
+    propagate_case: true
+
+  - trigger: "wholl"
+    replace: "who'll"
+    word: true
+    propagate_case: true
+
+  - trigger: "whod"
+    replace: "who'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "whove"
+    replace: "who've"
+    word: true
+    propagate_case: true
+
+  - trigger: "hed"
+    replace: "he'd"
+    word: true
+    propagate_case: true
+
+  - trigger: "everybodys"
+    replace: "everybody's"
+    word: true
+    propagate_case: true
+
+  - trigger: "everyones"
+    replace: "everyone's"
+    word: true
+    propagate_case: true
+
+  - trigger: "someones"
+    replace: "someone's"
+    word: true
+    propagate_case: true
+
+  - trigger: "somebodys"
+    replace: "somebody's"
+    word: true
+    propagate_case: true
+
+  - trigger: "nobodys"
+    replace: "nobody's"
+    word: true
+    propagate_case: true
+
+  - trigger: "noones"
+    replace: "no one's"
+    word: true
+    propagate_case: true
+
+  - trigger: "whens"
+    replace: "when's"
+    word: true
+    propagate_case: true
+
+  - trigger: "wheres"
+    replace: "where's"
+    word: true
+    propagate_case: true
+
+  - trigger: "whereve"
+    replace: "where've"
+    word: true
+    propagate_case: true
+
+  - trigger: "whenve"
+    replace: "when've"
+    word: true
+    propagate_case: true
+
+  - trigger: "whyve"
+    replace: "why've"
+    word: true
+    propagate_case: true
+
+  - trigger: "hows"
+    replace: "how's"
+    word: true
+    propagate_case: true
+
+  - trigger: "howve"
+    replace: "how've"
+    word: true
+    propagate_case: true
+
+  - trigger: "howre"
+    replace: "how're"
+    word: true
+    propagate_case: true
+
+  # And much more! For more information, visit the docs: https://espanso.org/docs/

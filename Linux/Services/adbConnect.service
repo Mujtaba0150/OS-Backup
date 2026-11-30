@@ -1,0 +1,21 @@
+[Unit]
+Description=Connect to Phone
+Wants=network-online.target
+After=network-online.target graphical.target
+
+[Service]
+Type=simple
+Environment=DISPLAY=:0
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+ExecStart=/bin/bash -c "while ! ping -c 1 8.8.8.8 >/dev/null 2>&1; do sleep 10; done; sleep 10; \
+(tlsOut=$(/opt/platform-tools/adb connect adb-R8VT500HNQT-e7XXEx._adb-tls-connect._tcp 2>&1) && \
+ echo \"$tlsOut\" | grep -q connected && \
+ ~/.local/bin/ntfy send \"Connected via TLS\") || \
+(tcpOut=$(/opt/platform-tools/adb connect 192.168.100.24:5555 2>&1) && \
+ echo \"$tcpOut\" | grep -q connected && \
+ ~/.local/bin/ntfy send \"Connected via TCP\") || \
+~/.local/bin/ntfy send \"Connection Failed\""
+
+[Install]
+WantedBy=graphical-session.target

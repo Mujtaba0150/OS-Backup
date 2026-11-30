@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Beeper startup script
+Comment=Beeper CLI
+Exec=beeper targets start desktop
+StartupNotify=false
+Terminal=false

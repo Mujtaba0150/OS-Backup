@@ -1,0 +1,23 @@
+{
+    "arrow-key-aliases": "hjkl",
+    "auto-resume": false,
+    "base-width": 750,
+    "blacklisted-desktop-dirs": "/usr/share/locale:/usr/share/app-install:/usr/share/kservices5:/usr/share/fk5:/usr/share/kservicetypes5:/usr/share/applications/screensavers:/usr/share/kde4:/usr/share/mimelnk",
+    "close-on-focus-out": true,
+    "disable-desktop-filters": false,
+    "display-backend": "auto",
+    "enable-application-mode": true,
+    "grab-mouse-pointer": true,
+    "hotkey-show-app": "<Primary>space",
+    "jump-keys": "1234567890abcdefghijklmnopqrstuvwxyz",
+    "keep-alive": true,
+    "layer-shell": true,
+    "max-recent-apps": 0,
+    "raise-if-started": false,
+    "render-on-screen": "mouse-pointer-monitor",
+    "show-tray-icon": true,
+    "terminal-command": "tilix",
+    "theme-name": "libadwaita-dark",
+    "tray-icon-name": "ulauncher-indicator-symbolic",
+    "window-shadow": 5
+}

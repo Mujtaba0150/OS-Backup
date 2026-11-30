@@ -1,0 +1,16 @@
+brave-browser
+brave-browser-nightly
+code
+copr:copr.fedorainfracloud.org:alternateved:eza
+copr:copr.fedorainfracloud.org:zeno:scrcpy
+fedora
+fedora-cisco-openh264
+home_cabelo
+mongodb-org-8.0
+protonvpn-fedora-stable
+rpmfusion-free
+rpmfusion-free-updates
+rpmfusion-nonfree
+rpmfusion-nonfree-updates
+terra
+updates

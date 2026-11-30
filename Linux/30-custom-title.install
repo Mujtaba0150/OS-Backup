@@ -1,0 +1,28 @@
+#!/usr/bin/bash
+
+set -eu
+
+command="${1:-}"
+kernelVersion="${2:-}"
+
+# Only process newly installed kernels.
+[[ "$command" == "add" ]] || exit 0
+
+# Ensure the machine ID is available.
+[[ -n "${KERNEL_INSTALL_MACHINE_ID:-}" ]] || exit 0
+
+bootRoot="${KERNEL_INSTALL_BOOT_ROOT:-/boot}"
+
+entryFile="${bootRoot%/}/loader/entries/${KERNEL_INSTALL_MACHINE_ID}-${kernelVersion}.conf"
+
+# Don't modify anything if the BLS entry doesn't exist.
+[[ -f "$entryFile" ]] || exit 0
+
+# Remove Fedora release and architecture suffix.
+displayVersion="${kernelVersion%%.fc[0-9]*}"
+
+# Fall back to the complete version if the pattern doesn't match.
+[[ -n "$displayVersion" ]] || displayVersion="$kernelVersion"
+
+# Update only the displayed title.
+sed -i "s|^title[[:space:]].*|title Fedora Linux ${displayVersion}|" "$entryFile"

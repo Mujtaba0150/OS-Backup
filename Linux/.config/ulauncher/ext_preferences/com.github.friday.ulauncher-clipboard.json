@@ -1,0 +1,12 @@
+{
+  "preferences": {
+    "manager": "GPaste",
+    "max_lines": "20",
+    "copy_hook": ""
+  },
+  "triggers": {
+    "copy": {
+      "keyword": "c"
+    }
+  }
+}

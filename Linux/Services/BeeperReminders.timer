@@ -1,0 +1,9 @@
+[Unit]
+Description=Run my Python script 30 seconds after login
+
+[Timer]
+OnStartupSec=30
+Unit=BeeperReminders.service
+
+[Install]
+WantedBy=timers.target

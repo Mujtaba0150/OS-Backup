@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Exec=ntfy subscribe mujtaba0150 'notify-send "ntfy" "$m"'
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name=ntfy Subscribe
+Comment=Subscribe to ntfy topic for desktop notifications

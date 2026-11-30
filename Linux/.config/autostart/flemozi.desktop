@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=flemozi
+Comment=flemozi startup script
+Exec=/usr/share/flemozi/flemozi --headless
+StartupNotify=false
+Terminal=false

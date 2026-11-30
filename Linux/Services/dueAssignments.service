@@ -1,0 +1,15 @@
+[Unit]
+Description=Check assignments and notify today's deadline
+Wants=network-online.target
+After=network-online.target NetworkManager-wait-online.service
+StartLimitIntervalSec=infinity
+StartLimitBurst=3
+
+[Service]
+Type=simple
+ExecStart=/bin/python -O "%h/Documents/Programming/Python/Bahria University Automation Project/checkAssignments.py"
+Restart=on-failure
+RestartSec=180s
+
+[Install]
+WantedBy=default.target

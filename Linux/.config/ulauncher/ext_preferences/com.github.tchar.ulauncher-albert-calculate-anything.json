@@ -1,0 +1,32 @@
+{
+  "preferences": {
+    "currency_provider": "fixerio",
+    "currency_provider_protocol": "http",
+    "api_key": "",
+    "cache": "86400",
+    "default_currencies": "USD,EUR,GBP,CAD",
+    "default_cities": "",
+    "units_conversion_mode": "normal",
+    "show_empty_placeholder": "n"
+  },
+  "triggers": {
+    "calc_kw": {
+      "keyword": "="
+    },
+    "time_kw": {
+      "keyword": "time"
+    },
+    "dec_kw": {
+      "keyword": "dec"
+    },
+    "hex_kw": {
+      "keyword": "hex"
+    },
+    "oct_kw": {
+      "keyword": "oct"
+    },
+    "bin_kw": {
+      "keyword": "bin"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Case-insensitive completion and cycling with single Tab
+set completion-ignore-case on
+set show-all-if-ambiguous on
+set menu-complete-display-prefix on

@@ -1,0 +1,7 @@
+com.github.dynobo.normcap
+com.github.skylot.jadx
+com.github.tchx84.Flatseal
+io.missioncenter.MissionCenter
+net.audiorelay.AudioRelay
+org.gtk.Gtk3theme.Adwaita-dark
+org.onlyoffice.desktopeditors
